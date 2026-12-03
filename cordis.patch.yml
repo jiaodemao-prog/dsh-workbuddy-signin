@@ -1,0 +1,4 @@
+# Adds the one-click WorkBuddy check-in pill to the composer dock.
+- insert:
+    - id: dsh-workbuddy-signin
+      name: dsh-workbuddy-signin

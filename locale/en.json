@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "WorkBuddy one-click check-in",
+    "description": "Adds a check-in pill above the composer and a WorkBuddy check-in entry in the left sidebar: the page shows the account, remaining credits, whether today is already claimed, the streak, and a claim button; the pill claims today's credits in one click and reports the outcome on itself (claimed +N credits · M-day streak, already checked in, or the failure reason). It reuses the sign-in and account pool of the installed dsh-connect-workbuddy plugin, stores no credential, and sends no request of its own upstream, so it needs dsh-connect-workbuddy enabled and its WorkBuddy desktop sign-in readable. This plugin hands the running desktop app's path to WORKBUDDY_APP_EXECUTABLE when that variable is unset. Turning this plugin off removes both entries and leaves dsh-connect-workbuddy unchanged."
+  }
+}

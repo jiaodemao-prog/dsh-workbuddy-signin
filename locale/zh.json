@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "WorkBuddy 一键签到",
+    "description": "在输入框上方的工具条里加一个「签到」按钮，同时在左侧栏加一个「WorkBuddy 签到」入口：入口页面显示账号、剩余积分、今日是否已签到、连签天数，并可直接领取；按钮点一下即领当天的签到积分，结果显示在按钮上（已领 +N 积分 · 连签 M 天 / 今天已签到 / 失败原因）。它复用已安装的 dsh-connect-workbuddy 的登录态与账号池，本身不保存任何凭据、也不额外请求上游；因此需要 dsh-connect-workbuddy 处于启用状态，且它能读到 WorkBuddy 桌面端的登录态。读不到时按钮与页面都会说明。当 WORKBUDDY_APP_EXECUTABLE 未设置时，本插件会把正在运行的 WorkBuddy 桌面端路径交给它。关闭本插件后两个入口消失，dsh-connect-workbuddy 自身的功能不受影响。"
+  }
+}
